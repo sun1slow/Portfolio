@@ -23,6 +23,7 @@
 
 ## 추가 학습 노트
 
+- [01~11회차 학습 이력: C 기초와 ATmega128A](docs/learning/foundations_01_11.md) — 회차별 핵심 개념, 기존 프로젝트 연결, 복습 계획
 - [USART · 인터럽트 · 타이머 · PWM](docs/learning/uart_interrupt_timer_pwm.md) — 12~13회차 핵심 개념과 후속 실습 계획 (보드 검증 예정)
 
 ## 폴더 구성
