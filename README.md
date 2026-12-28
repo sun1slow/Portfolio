@@ -21,6 +21,10 @@
 | P03 | [atmega128a/P03_fnd_single](atmega128a/P03_fnd_single) | 7세그먼트 1자리에 0~9 표시 | 숫자 코드 배열, 지역 변수 |
 | P04 | [atmega128a/P04_fnd_4digit_counter](atmega128a/P04_fnd_4digit_counter) | 4자리 7세그먼트 0~9999 카운터 | 다이내믹 구동, static |
 
+## 추가 학습 노트
+
+- [USART · 인터럽트 · 타이머 · PWM](docs/learning/uart_interrupt_timer_pwm.md) — 12~13회차 핵심 개념과 후속 실습 계획 (보드 검증 예정)
+
 ## 폴더 구성
 
 ```
