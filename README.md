@@ -26,6 +26,8 @@
 - [01~11회차 학습 이력: C 기초와 ATmega128A](docs/learning/foundations_01_11.md) — 회차별 핵심 개념, 기존 프로젝트 연결, 복습 계획
 - [USART · 인터럽트 · 타이머 · PWM](docs/learning/uart_interrupt_timer_pwm.md) — 12~13회차 핵심 개념과 후속 실습 계획 (보드 검증 예정)
 
+- [14회차 Timer1 Fast PWM](docs/learning/lesson14_timer1_fast_pwm.md) — 50 Hz / 25% 계산, 수업 사진, 예측 파형 및 복습용 코드 (보드 검증 예정)
+
 ## 폴더 구성
 
 ```
