@@ -27,6 +27,7 @@
 - [USART · 인터럽트 · 타이머 · PWM](docs/learning/uart_interrupt_timer_pwm.md) — 12~13회차 핵심 개념과 후속 실습 계획 (보드 검증 예정)
 
 - [14회차 Timer1 Fast PWM](docs/learning/lesson14_timer1_fast_pwm.md) — 50 Hz / 25% 계산, 수업 사진, 예측 파형 및 복습용 코드 (보드 검증 예정)
+- [15회차 HD44780U LCD 4-bit 통신](docs/learning/lesson15_lcd_4bit.md) — 니블 전송, 비트마스킹, 문자열 및 카운터 표시, 개념도 (보드 검증 예정)
 
 ## 폴더 구성
 
